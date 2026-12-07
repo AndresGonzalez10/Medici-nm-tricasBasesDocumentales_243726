@@ -14,3 +14,18 @@
 
   [+] Completado | queries=107 | QPS=1.3375 | P50=5900.47ms | P95=13104.96ms | P99=13598.79ms
   [+] Resultado guardado en: C:\Users\USER\Documents\Tareas\Cuatri7\bda\unidad2\PuntoDeVentaDeCafeteria\entregables\resultados.csv
+
+============================================================
+  engine=postgres | profile=severe | query=q2 | concurrency=10 | run=0
+  allowDiskUse=False | work_mem=4MB | duration=60s
+============================================================
+  [warmup] Completado | queries=78 | errors=0
+
+============================================================
+  engine=postgres | profile=severe | query=q2 | concurrency=10 | run=1
+  allowDiskUse=False | work_mem=4MB | duration=300s
+============================================================
+
+  [+] Completado | ok=370 err=0 | QPS=1.2333 | P50=6496.49ms | P95=13695.15ms | P99=14204.13ms
+  [+] Telemetría | throttled=3418.252s | max_rss=38.59MB | max_ws=912.61MB | spill=False | status=ok | M3=3.6286 ms/1k
+  [+] Guardado en: C:\Users\USER\Documents\Tareas\Cuatri7\bda\unidad2\PuntoDeVentaDeCafeteria\entregables\ESQUEMA_CSV\resultados.csv y series/postgres_severe_q2_c10_r1.json

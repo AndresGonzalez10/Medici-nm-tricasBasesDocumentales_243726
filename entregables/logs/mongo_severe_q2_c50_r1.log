@@ -14,3 +14,18 @@
 
   [+] Completado | queries=50 | QPS=0.625 | P50=383531.22ms | P95=387837.16ms | P99=387936.42ms
   [+] Resultado guardado en: C:\Users\USER\Documents\Tareas\Cuatri7\bda\unidad2\PuntoDeVentaDeCafeteria\entregables\resultados.csv
+
+============================================================
+  engine=mongo | profile=severe | query=q2 | concurrency=50 | run=0
+  allowDiskUse=False | work_mem=4MB | duration=60s
+============================================================
+  [warmup] Completado | queries=0 | errors=50
+
+============================================================
+  engine=mongo | profile=severe | query=q2 | concurrency=50 | run=1
+  allowDiskUse=False | work_mem=4MB | duration=300s
+============================================================
+
+  [+] Completado | ok=200 err=0 | QPS=0.6667 | P50=82649.42ms | P95=84460.59ms | P99=84693.27ms
+  [+] Telemetría | throttled=4336.21s | max_rss=555.66MB | max_ws=809.99MB | spill=False | status=ok | M3=7.3053 ms/1k
+  [+] Guardado en: C:\Users\USER\Documents\Tareas\Cuatri7\bda\unidad2\PuntoDeVentaDeCafeteria\entregables\ESQUEMA_CSV\resultados.csv y series/mongo_severe_q2_c50_r1.json

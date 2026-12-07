@@ -14,3 +14,69 @@
 
   [+] Completado | queries=50 | QPS=0.625 | P50=218235.38ms | P95=240215.39ms | P99=242572.33ms
   [+] Resultado guardado en: C:\Users\USER\Documents\Tareas\Cuatri7\bda\unidad2\PuntoDeVentaDeCafeteria\entregables\resultados.csv
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import subprocess, sys; sys.exit(subprocess.run([sys.executable] + sys.argv[2:], timeout=int(sys.argv[1])).returncode)
+                                     ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\subprocess.py", line 1239, in communicate
+    sts = self.wait(timeout=self._remaining_time(endtime))
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\subprocess.py", line 1278, in wait
+    return self._wait(timeout=timeout)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\subprocess.py", line 1607, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['C:\\Users\\USER\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe', 'benchmark_runner/runner.py', '--engine', 'postgres', '--profile', 'baseline', '--query', 'q1', '--query-label', 'q1', '--concurrency', '50', '--duration', '60', '--run-number', '0', '--work-mem', '4MB', '--allow-disk', 'true', '--skip-csv']' timed out after 150 seconds
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import subprocess, sys; sys.exit(subprocess.run([sys.executable] + sys.argv[2:], timeout=int(sys.argv[1])).returncode)
+                                     ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\subprocess.py", line 1239, in communicate
+    sts = self.wait(timeout=self._remaining_time(endtime))
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\subprocess.py", line 1278, in wait
+    return self._wait(timeout=timeout)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\subprocess.py", line 1607, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['C:\\Users\\USER\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe', 'benchmark_runner/runner.py', '--engine', 'postgres', '--profile', 'baseline', '--query', 'q1', '--query-label', 'q1', '--concurrency', '50', '--duration', '300', '--run-number', '1', '--work-mem', '4MB', '--allow-disk', 'true']' timed out after 450 seconds
+
+============================================================
+  engine=postgres | profile=baseline | query=q1 | concurrency=50 | run=0
+  allowDiskUse=True | work_mem=4MB | duration=60s
+============================================================
+  [warmup] Completado | queries=14 | errors=4202
+
+============================================================
+  engine=postgres | profile=baseline | query=q1 | concurrency=50 | run=1
+  allowDiskUse=True | work_mem=4MB | duration=300s
+============================================================
+
+  [+] Completado | ok=0 err=58247 | QPS=0.0 | P50=0.0ms | P95=0.0ms | P99=0.0ms
+  [+] Telemetría | throttled=114.077s | max_rss=1755.63MB | max_ws=2037.8MB | spill=False | status=error: could not write to file "base/pgsql_tmp/pgsql_tmp84546.0": R | M3= ms/1k
+  [+] Guardado en: C:\Users\USER\Documents\Tareas\Cuatri7\bda\unidad2\PuntoDeVentaDeCafeteria\entregables\ESQUEMA_CSV\resultados.csv y series/postgres_baseline_q1_c50_r1.json
+
+============================================================
+  engine=postgres | profile=baseline | query=q1 | concurrency=50 | run=0
+  allowDiskUse=True | work_mem=4MB | duration=60s
+============================================================
+  [warmup] Completado | queries=0 | errors=702
+
+============================================================
+  engine=postgres | profile=baseline | query=q1 | concurrency=50 | run=0
+  allowDiskUse=True | work_mem=4MB | duration=60s
+============================================================
+  [warmup] Completado | queries=50 | errors=0
+
+============================================================
+  engine=postgres | profile=baseline | query=q1 | concurrency=50 | run=1
+  allowDiskUse=True | work_mem=4MB | duration=300s
+============================================================
+
+  [+] Completado | ok=6 err=47 | QPS=0.02 | P50=217826.25ms | P95=218227.98ms | P99=218227.98ms
+  [+] Telemetría | throttled=825.595s | max_rss=1936.13MB | max_ws=3979.48MB | spill=True | status=spill | M3=189.0907 ms/1k
+  [+] Guardado en: C:\Users\USER\Documents\Tareas\Cuatri7\bda\unidad2\PuntoDeVentaDeCafeteria\entregables\ESQUEMA_CSV\resultados.csv y series/postgres_baseline_q1_c50_r1.json

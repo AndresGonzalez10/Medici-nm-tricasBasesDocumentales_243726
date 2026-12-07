@@ -1,0 +1,15 @@
+
+============================================================
+  engine=postgres | profile=medium | query=q1_wm64 | concurrency=50 | run=0
+  allowDiskUse=False | work_mem=64MB | duration=60s
+============================================================
+  [warmup] Completado | queries=0 | errors=50
+
+============================================================
+  engine=postgres | profile=medium | query=q1_wm64 | concurrency=50 | run=2
+  allowDiskUse=False | work_mem=64MB | duration=300s
+============================================================
+
+  [+] Completado | ok=0 err=374 | QPS=0.0 | P50=0.0ms | P95=0.0ms | P99=0.0ms
+  [+] Telemetría | throttled=5395.399s | max_rss=1951.21MB | max_ws=2046.96MB | spill=False | status=oom | M3= ms/1k
+  [+] Guardado en: C:\Users\USER\Documents\Tareas\Cuatri7\bda\unidad2\PuntoDeVentaDeCafeteria\entregables\ESQUEMA_CSV\resultados.csv y series/postgres_medium_q1_wm64_c50_r2.json

@@ -14,3 +14,20 @@
 
   [+] Completado | queries=447 | QPS=5.5875 | P50=8881.23ms | P95=14807.03ms | P99=18610.25ms
   [+] Resultado guardado en: C:\Users\USER\Documents\Tareas\Cuatri7\bda\unidad2\PuntoDeVentaDeCafeteria\entregables\resultados.csv
+timeout: failed to execute process: No such file or directory (os error 2)
+timeout: failed to execute process: No such file or directory (os error 2)
+
+============================================================
+  engine=mongo | profile=baseline | query=q2 | concurrency=50 | run=0
+  allowDiskUse=False | work_mem=4MB | duration=60s
+============================================================
+  [warmup] Completado | queries=355 | errors=0
+
+============================================================
+  engine=mongo | profile=baseline | query=q2 | concurrency=50 | run=1
+  allowDiskUse=False | work_mem=4MB | duration=300s
+============================================================
+
+  [+] Completado | ok=1728 err=0 | QPS=5.76 | P50=8491.53ms | P95=14397.26ms | P99=17512.5ms
+  [+] Telemetría | throttled=3583.339s | max_rss=842.07MB | max_ws=953.68MB | spill=False | status=ok | M3=3.1114 ms/1k
+  [+] Guardado en: C:\Users\USER\Documents\Tareas\Cuatri7\bda\unidad2\PuntoDeVentaDeCafeteria\entregables\ESQUEMA_CSV\resultados.csv y series/mongo_baseline_q2_c50_r1.json

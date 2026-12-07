@@ -14,3 +14,33 @@
 
   [+] Completado | queries=20 | QPS=0.25 | P50=48606.65ms | P95=61154.04ms | P99=61154.04ms
   [+] Resultado guardado en: C:\Users\USER\Documents\Tareas\Cuatri7\bda\unidad2\PuntoDeVentaDeCafeteria\entregables\resultados.csv
+
+============================================================
+  engine=postgres | profile=medium | query=q1 | concurrency=10 | run=0
+  allowDiskUse=True | work_mem=4MB | duration=60s
+============================================================
+  [warmup] Completado | queries=0 | errors=140
+
+============================================================
+  engine=postgres | profile=medium | query=q1 | concurrency=10 | run=1
+  allowDiskUse=True | work_mem=4MB | duration=300s
+============================================================
+
+  [+] Completado | ok=0 err=700 | QPS=0.0 | P50=0.0ms | P95=0.0ms | P99=0.0ms
+  [+] Telemetría | throttled=Nones | max_rss=MB | max_ws=MB | spill=False | status=error: connection to server at "localhost" (::1), port 5432 failed: | M3= ms/1k
+  [+] Guardado en: C:\Users\USER\Documents\Tareas\Cuatri7\bda\unidad2\PuntoDeVentaDeCafeteria\entregables\ESQUEMA_CSV\resultados.csv y series/postgres_medium_q1_c10_r1.json
+
+============================================================
+  engine=postgres | profile=medium | query=q1 | concurrency=10 | run=0
+  allowDiskUse=True | work_mem=4MB | duration=60s
+============================================================
+  [warmup] Completado | queries=13 | errors=0
+
+============================================================
+  engine=postgres | profile=medium | query=q1 | concurrency=10 | run=1
+  allowDiskUse=True | work_mem=4MB | duration=300s
+============================================================
+
+  [+] Completado | ok=50 err=0 | QPS=0.1667 | P50=64189.42ms | P95=80092.52ms | P99=82826.24ms
+  [+] Telemetría | throttled=1331.742s | max_rss=558.18MB | max_ws=1893.77MB | spill=True | status=spill | M3=17.8208 ms/1k
+  [+] Guardado en: C:\Users\USER\Documents\Tareas\Cuatri7\bda\unidad2\PuntoDeVentaDeCafeteria\entregables\ESQUEMA_CSV\resultados.csv y series/postgres_medium_q1_c10_r1.json

@@ -1,0 +1,15 @@
+
+============================================================
+  engine=postgres | profile=baseline | query=q1_wm64 | concurrency=10 | run=0
+  allowDiskUse=False | work_mem=64MB | duration=60s
+============================================================
+  [warmup] Completado | queries=20 | errors=0
+
+============================================================
+  engine=postgres | profile=baseline | query=q1_wm64 | concurrency=10 | run=1
+  allowDiskUse=False | work_mem=64MB | duration=300s
+============================================================
+
+  [+] Completado | ok=88 err=0 | QPS=0.2933 | P50=35479.85ms | P95=42157.05ms | P99=45565.58ms
+  [+] Telemetría | throttled=898.055s | max_rss=1958.79MB | max_ws=4066.9MB | spill=True | status=spill | M3=15.9639 ms/1k
+  [+] Guardado en: C:\Users\USER\Documents\Tareas\Cuatri7\bda\unidad2\PuntoDeVentaDeCafeteria\entregables\ESQUEMA_CSV\resultados.csv y series/postgres_baseline_q1_wm64_c10_r1.json
